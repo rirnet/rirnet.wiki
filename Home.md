@@ -1,3 +1,3 @@
 Welcome to the rirnet wiki!
 
-[TESTS](https://github.com/majamarcela/rirnet/wiki/SUGGESTED-IMPROVEMENTS-AND-TESTS)
+[IMPROVEMENTS](https://github.com/majamarcela/rirnet/wiki/SUGGESTED-IMPROVEMENTS-AND-TESTS) - The improvements that are currently discussed or planned. 
