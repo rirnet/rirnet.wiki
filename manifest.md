@@ -1,5 +1,5 @@
-`Dear Erik and Felix in the future
-You are reading this because you are once again stuck
+`Dear Erik and Felix in the future`
+`You are reading this because you are once again stuck
 in your shitty project. `
 
 Now you are probably wondering how you ended up in this
