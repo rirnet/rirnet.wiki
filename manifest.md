@@ -1,7 +1,7 @@
 ```
 Dear Erik and Felix in the future
 You are reading this because you are once again stuck
-in your shitty project. 
+in your proyec. 
 
 Now you are probably wondering how you ended up in this
 mess, and let me tell you: you failed to follow the steps
